@@ -1,0 +1,26 @@
+{
+  "name": "daylist-line-relay",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": {
+    "LINE_ADD_FRIEND_URL": "",
+    "MONTHLY_LIMIT": "200"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "daylist-line-relay",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  }
+}

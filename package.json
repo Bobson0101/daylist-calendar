@@ -1,0 +1,11 @@
+{
+  "name": "daylist-calendar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test ios/test/*.test.mjs server/test/*.test.mjs",
+    "build:ios": "python3 ios/build.py",
+    "check": "python3 tools/check_repository.py"
+  }
+}

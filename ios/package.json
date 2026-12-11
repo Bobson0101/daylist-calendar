@@ -1,0 +1,9 @@
+{
+  "name": "daylist-ios-scriptable",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
