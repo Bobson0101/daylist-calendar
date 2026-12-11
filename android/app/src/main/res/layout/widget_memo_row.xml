@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_memo_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:orientation="horizontal" android:padding="10dp" android:background="@drawable/widget_note_paper">
+    <TextView android:id="@+id/widget_memo_color" android:layout_width="3dp" android:layout_height="match_parent" android:background="#AC541F" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:orientation="vertical">
+        <TextView android:id="@+id/widget_memo_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:ellipsize="end" android:textSize="14sp" android:textStyle="bold" android:textColor="#20372C" />
+        <TextView android:id="@+id/widget_memo_body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:maxLines="5" android:ellipsize="end" android:lineSpacingExtra="3dp" android:textSize="13sp" android:textColor="#35483B" />
+        <TextView android:id="@+id/widget_memo_dates" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textSize="10sp" android:textColor="#718176" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,55 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.daylist.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.daylist.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 10
+        versionName '1.7.0'
+    }
+
+    def privateStorePath = System.getenv('DAYLIST_KEYSTORE_PATH')
+    if (privateStorePath) {
+        for (String signingVariable in ['DAYLIST_KEYSTORE_PASSWORD', 'DAYLIST_KEY_ALIAS', 'DAYLIST_KEY_PASSWORD']) {
+            if (!System.getenv(signingVariable)) throw new GradleException("Missing signing environment variable: " + signingVariable)
+        }
+        signingConfigs {
+            owner {
+                storeFile file(privateStorePath)
+                storePassword System.getenv('DAYLIST_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('DAYLIST_KEY_ALIAS')
+                keyPassword System.getenv('DAYLIST_KEY_PASSWORD')
+            }
+        }
+        buildTypes {
+            debug { signingConfig signingConfigs.owner }
+            release { signingConfig signingConfigs.owner }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    testOptions {
+        unitTests.includeAndroidResources = true
+    }
+
+    lint {
+        abortOnError true
+        checkReleaseBuilds true
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+    testImplementation 'androidx.test:core:1.6.1'
+}

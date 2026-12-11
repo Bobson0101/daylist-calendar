@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">日常清單</string>
+    <string name="widget_name">日常清單</string>
+    <string name="widget_description">查看今日待辦與全部備忘錄，點記事內容即可編輯。</string>
+    <string name="widget_empty">還沒有內容\n點 ＋ 新增待辦，或點 ✎ 開始記事</string>
+    <string name="widget_hint">點待辦勾選完成 · 點記事內容編輯</string>
+    <string name="add_task">新增待辦</string>
+    <string name="refresh">重新整理待辦與記事本</string>
+    <string name="widget_status">完成狀態</string>
+    <string name="widget_open">開啟今天待辦</string>
+    <string name="widget_refresh_icon">↻</string>
+    <string name="widget_add_icon">＋</string>
+    <string name="widget_prompt">今天想完成哪些事？</string>
+    <string name="add_memo">新增備忘錄</string>
+    <string name="widget_memo_icon">✎</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/widget_background" android:padding="14dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <LinearLayout android:id="@+id/widget_open" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:contentDescription="@string/widget_open">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/widget_name" android:textColor="#20372C" android:textSize="19sp" android:textStyle="bold" />
+            <TextView android:id="@+id/widget_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="@string/app_name" android:textColor="#63776B" android:textSize="11sp" />
+        </LinearLayout>
+        <TextView android:id="@+id/widget_refresh" android:layout_width="36dp" android:layout_height="48dp" android:gravity="center" android:text="@string/widget_refresh_icon" android:textSize="25sp" android:textColor="#256B55" android:contentDescription="@string/refresh" />
+        <TextView android:id="@+id/widget_add" android:layout_width="36dp" android:layout_height="48dp" android:gravity="center" android:text="@string/widget_add_icon" android:textSize="26sp" android:textColor="#256B55" android:contentDescription="@string/add_task" />
+        <TextView android:id="@+id/widget_memo_add" android:layout_width="36dp" android:layout_height="48dp" android:gravity="center" android:text="@string/widget_memo_icon" android:textSize="24sp" android:textColor="#256B55" android:contentDescription="@string/add_memo" />
+    </LinearLayout>
+    <TextView android:id="@+id/widget_count" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:layout_marginBottom="6dp" android:text="@string/widget_prompt" android:textColor="#256B55" android:textSize="11sp" />
+    <ProgressBar android:id="@+id/widget_progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="3dp" android:progressTint="#256B55" android:progressBackgroundTint="#DCE8DC" android:max="100" />
+    <FrameLayout android:id="@+id/widget_content" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="7dp">
+        <ListView android:id="@+id/widget_list" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@android:color/transparent" android:dividerHeight="6dp" android:scrollbars="none" />
+        <TextView android:id="@+id/widget_empty" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="@string/widget_empty" android:textColor="#63776B" android:textSize="13sp" android:lineSpacingExtra="5dp" />
+    </FrameLayout>
+    <TextView android:id="@+id/widget_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="@string/widget_hint" android:textColor="#6C8172" android:textSize="10sp" />
+</LinearLayout>
